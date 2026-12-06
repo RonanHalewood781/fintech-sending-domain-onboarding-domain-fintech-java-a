@@ -1,0 +1,19 @@
+# fintech-sending-domain-onboarding-domain-fintech-java-a
+
+> Java service example for SPF, DKIM, and DMARC onboarding with audit-aware payment notifications.
+
+## What this repository proves
+
+User outcome: A deterministic payment-notification policy and executable sending-domain onboarding flow.
+Use case: fintech-domain-onboarding
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.email.send`
+
+Infrai capabilities used: dns.domain.add, dns.record.upsert, dns.domain.verify, email.domain.verify, email.send
+Runnable entry points: see README.md
+Verification sources: `src/test/java/dev/infrai/fintech/service/PaymentNotificationPolicyTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
